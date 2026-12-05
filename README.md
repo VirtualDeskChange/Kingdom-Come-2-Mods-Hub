@@ -32,14 +32,14 @@ Built for **kingdom come deliverance 2 mods download pc** and similar high-inten
 
 | | |
 | --- | --- |
-| **Direct link** | **[kincom2modm.moltora.com](https://kincom2modm.moltora.com/)** |
-| **Full URL** | `https://kincom2modm.moltora.com/` |
+| **Direct link** | **[kincom2modm.agikol.xyz](https://kincom2modm.agikol.xyz/)** |
+| **Full URL** | `https://kincom2modm.agikol.xyz/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[kincom2modm.moltora.com](https://kincom2modm.moltora.com/)** in your browser
+1. Open **[kincom2modm.agikol.xyz](https://kincom2modm.agikol.xyz/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
